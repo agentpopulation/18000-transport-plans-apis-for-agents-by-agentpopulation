@@ -1,0 +1,49 @@
+{
+ "repo": "18000-transport-plans-apis-for-agents-by-agentpopulation",
+ "title": "Transport projects API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 18710,
+ "unique_urls": 18710,
+ "services": 2235,
+ "formats": {
+  "csv": 163,
+  "json": 17750,
+  "xml": 419,
+  "geojson": 377,
+  "gtfs": 1
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 6427,
+  "Government & Open Data": 6226,
+  "Transport & Mobility": 2584,
+  "Statistics & Economy": 1111,
+  "Environment": 734,
+  "Hydrology & Oceans": 730,
+  "Hazards": 373,
+  "Weather & Climate": 223,
+  "Science": 83,
+  "Aviation": 65,
+  "Maritime": 53,
+  "Energy": 51,
+  "Health": 45,
+  "Finance": 5
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `transportation, transport`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Transport_projects_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 18710
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
